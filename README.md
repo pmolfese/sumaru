@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Sumaru development has moved to [AFNI Labs](https://github.com/pmolfese/afni-labs).**
+>
+> See the [current source and build instructions](https://github.com/pmolfese/afni-labs/tree/main/apps/sumaru) and [report bugs or request features](https://github.com/pmolfese/afni-labs/issues) there.
+>
+> The [Sumaru 0.5.0 macOS download](https://github.com/pmolfese/sumaru/releases/tag/v0.5.0) remains available here. We plan to release Sumaru 0.6.0 from [AFNI Labs](https://github.com/pmolfese/afni-labs/releases).
+
 <h1 align="center">sumaru</h1>
 
 <p align="center"><strong>An experimental Rust viewer for SUMA-style neuroimaging data.</strong></p>
